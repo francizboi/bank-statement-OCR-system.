@@ -1,0 +1,5 @@
+{
+  "name": "Bank Statement OCR",
+  "description": "An intelligent tool that takes images or PDF files of bank statements as input, extracts transaction information using Gemini, and allows you to download the data in CSV format.",
+  "requestFramePermissions": []
+}
